@@ -1,6 +1,8 @@
     Note: Creation of the initial UI was made possible with the help of Microsoft Copilot,
     particularly in regards to creation of and traversal of fragments.
 
+***
+
 **Activity_Main.xml** 
 
     activity_main.xml designs the basic format of the app. 
@@ -11,6 +13,8 @@
 
     The bottom navigation bar pulls from android.material's BottomNavigationView
     - makes use of the res/menu folder.
+
+***
 
 **MainActivity.kt** 
 
@@ -26,12 +30,16 @@
     BottomNavigationView listener, where Fragments are selected when a button ID is recognized as pressed. 
     The listener then replaces the current fragment container with the selected fragment.
 
+***
+
 **Nav Menu Buttons** 
 
     Creation of buttons and icons for the bottom nav menu is handled in res/menu/bottom_nav_menu.xml.
 
     Each button item in this file simply reference an access ID, image, and title.
     Functionality for pages associated with buttons should be handled within their own Fragment or .xml file.
+
+***
 
 **Fragments and XML** 
 
@@ -43,6 +51,7 @@
     Fragments can handle functionality within their class, or inflate an XML file to perform it's functions.
 
 
+***
 
 **AndroidManifest.xml**
 
