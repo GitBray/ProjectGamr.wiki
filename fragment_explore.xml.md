@@ -1,0 +1,1 @@
+This fragment currently contains eight toggle buttons that represent possible filters for the profile viewing algorithm in the people fragment. However, they are not functional as of 4/16.
