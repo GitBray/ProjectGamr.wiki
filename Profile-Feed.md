@@ -14,10 +14,14 @@
     As of Sprint 1, Users are called one-by-one from the database, without any 
     matching algorithm
 
+***
+
 **handleSwipe**
 
     The handleSwipe function communicates a user's choice on a profile with the 
     database, and logs the choice, accessible in logcat
+
+***
 
 **Swipeable Profile Card**
 
@@ -26,10 +30,14 @@
 
     Is made up of a Box containing a ProfileCard Composable. 
 
+***
+
 **Profile Card**
 
     The ProfileCard Composable stores the actual information of the card to be presented.
 
+
+***
 
 **LocalUser**
 
