@@ -67,5 +67,14 @@
 **fragment_explore.xml**
 
     This fragment currently contains eight toggle buttons that represent possible
-    filters for the profile viewing algorithm in the people fragment.
-    However, they are not functional as of 4/16.
+    filters for the profile viewing algorithm to be used in the people fragment.
+    However, they are currently not functional.
+
+
+***
+
+**fragment_profile.xml**
+
+    This fragment contains two editable text boxes that will be displayed on the
+    current user's profile, as well as a save button and a discard button. This
+    page does not currently communicate with the database.
