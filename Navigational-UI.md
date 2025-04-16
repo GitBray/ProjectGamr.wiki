@@ -13,6 +13,7 @@
     - makes use of the res/menu folder.
 
 **MainActivity.kt** 
+
     MainActivity.kt handles the transition of fragments after the user has logged in.
 
     The MainActivity class extends AppCompatActivity(), a library that assists in making android programs work on older versions.
@@ -32,7 +33,7 @@
     Each button item in this file simply reference an access ID, image, and title.
     Functionality for pages associated with buttons should be handled within their own Fragment or .xml file.
 
-**Fragments and XML** -
+**Fragments and XML** 
 
     All navigational buttons are associated with a fragment and an XML file. 
 
