@@ -1,17 +1,18 @@
-Note: Creation of the initial UI was made possible with the help of Microsoft Copilot,
-particularly in regards to creation of and traversal of fragments.
+    Note: Creation of the initial UI was made possible with the help of Microsoft Copilot,
+    particularly in regards to creation of and traversal of fragments.
 
-**Activity_Main.xml** -
+**Activity_Main.xml** 
 
     activity_main.xml designs the basic format of the app. 
     It is a Linear Layout with vertical orientation, meaning subsequent additions are aligned vertically.
 
-the FrameLayout item is a fragment container, and assists in calling fragments when neccesary (as will be elaborated on in the ActivityMain.kt section).
+    the FrameLayout item is a fragment container, and assists in calling fragments when neccessary 
+    (as will be elaborated on in the ActivityMain.kt section).
 
     The bottom navigation bar pulls from android.material's BottomNavigationView
     - makes use of the res/menu folder.
 
-**MainActivity.kt** -
+**MainActivity.kt** 
     MainActivity.kt handles the transition of fragments after the user has logged in.
 
     The MainActivity class extends AppCompatActivity(), a library that assists in making android programs work on older versions.
@@ -24,7 +25,7 @@ the FrameLayout item is a fragment container, and assists in calling fragments w
     BottomNavigationView listener, where Fragments are selected when a button ID is recognized as pressed. 
     The listener then replaces the current fragment container with the selected fragment.
 
-**Nav Menu Buttons** -
+**Nav Menu Buttons** 
 
     Creation of buttons and icons for the bottom nav menu is handled in res/menu/bottom_nav_menu.xml.
 
@@ -35,7 +36,8 @@ the FrameLayout item is a fragment container, and assists in calling fragments w
 
     All navigational buttons are associated with a fragment and an XML file. 
 
-    For the most part, app functionality should be handled within these fragments, where code in MainActivity.kt should call fragments when needed.
+    For the most part, app functionality should be handled within these fragments
+    code in MainActivity.kt should call fragments when needed.
 
     Fragments can handle functionality within their class, or inflate an XML file to perform it's functions.
 
