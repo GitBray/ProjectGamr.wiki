@@ -60,3 +60,9 @@
 
     A notable 'feature' is that the LoginHostActivity fragment is called before
     MainActivity, as a way of having the login page appear before the main app.
+
+
+***
+
+**fragment_explore.xml**
+    This fragment currently contains eight toggle buttons that represent possible filters for the profile viewing algorithm in the people fragment.However, they are not functional as of 4/16.
