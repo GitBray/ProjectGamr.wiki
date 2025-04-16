@@ -44,4 +44,10 @@
 
 
 
+**AndroidManifest.xml**
 
+    AndroidManifest contains few changes from it's initialization on creation of a 
+    'Basic Activity' in Android Studio
+
+    A notable 'feature' is that the LoginHostActivity fragment is called before
+    MainActivity, as a way of having the login page appear before the main app.
