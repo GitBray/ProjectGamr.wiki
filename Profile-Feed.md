@@ -11,8 +11,7 @@
     The use of this database allows for the app to remember what profiles have 
     already been swiped on by the current user, only presenting untouched profiles to the user when they revisit the feed screen
 
-    As of Sprint 1, Users are called one-by-one from the database, without any 
-    matching algorithm
+    As of Sprint 2, Profiles are sorted by distance, with the nearest profiles appearing first.
 
 ***
 
