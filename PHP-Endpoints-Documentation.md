@@ -14,3 +14,17 @@ get_users.php
 GET ?user_id=1 (which is TheRealBatman)
 Returns: all user profiles except current user
 Used for testing and admin viewing
+
+check_and_insert.php
+Checks for mutual "like" swipes between users, matches 
+are inserted into the match's table.
+returns "match" or "no match" 
+
+get_messages.php
+Fetches the full chat history between two users, sorted 
+chronologically 
+returns meesage_id, sender_id, reciever_id, message, timestamp
+
+send_message.php
+Inserts a new message between two users into the 'messages' table
+returns "success" on a success and "error" on a failure
