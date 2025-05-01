@@ -78,7 +78,7 @@ It's current value of '1001' is mostly arbitrary.
 
 ***
 
-** Deprecated Functions **
+**Deprecated Functions**
 requestPermissions() and getFromLocation() are largely deprecated import functions.
 
 Any changes made in PeopleFragment before a commit will likely result in Android Studio having an issue with the use of these functions.
