@@ -84,3 +84,5 @@ requestPermissions() and getFromLocation() are largely deprecated import functio
 Any changes made in PeopleFragment before a commit will likely result in Android Studio having an issue with the use of these functions.
 
 For our purposes, the app should run fine with the use of them, but they should be changed in the future.
+
+***
