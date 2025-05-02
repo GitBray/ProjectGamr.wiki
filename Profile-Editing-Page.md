@@ -1,4 +1,4 @@
-# Profile Editing Page
+# Profile Page
 The ProfileFragment in the Gamr app allows users to edit and manage their profile, similar to how Tinder handles user customization. It supports real-time data updates to a MySQL database using a PHP backend and is designed to be intuitive and responsive.
 
 ## Key Features
