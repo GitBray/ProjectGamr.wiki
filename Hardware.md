@@ -3,6 +3,8 @@
 **Installation** 
 
     Installation simply requires an android device with USB debugging enabled in the developer options.
+    Plug the android device into the computer running android studio. Android studio should detect the device.
+
 
 ***
 
