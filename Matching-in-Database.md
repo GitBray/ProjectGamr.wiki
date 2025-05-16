@@ -1,4 +1,6 @@
-** PHP and Logic **
+**PHP and Logic**
+
+***
 
 For the 5/15/25 Commits, be sure to download the updated submit_swipe.php and the new get_matches.php
 
@@ -13,6 +15,8 @@ If both users swiped right on each other, the match will be added to our matches
 
 ** PeopleFragment.kt **
 
+***
+
 The logic for determining and storing matches is handled almost entirely in the php.
 
 The logic for displaying the match, is handled in PeopleFragment
@@ -22,6 +26,8 @@ As of the current commit, under handleSwipe(), a line has been added to check if
 Work is currently underway for a card that will redirect users to their match if they so choose, and is nearly finished (subsequently this section will be changed to reflect that)
 
 ** MatchListFragment.kt **
+
+***
 
 Access of the backend is handled in the loadMatches() function within MatchListFragment.kt
 
