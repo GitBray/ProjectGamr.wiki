@@ -13,7 +13,8 @@ The body will output "Match created". This will be used in PeopleFragment to com
 
 If both users swiped right on each other, the match will be added to our matches table, with a 'key' in the database. This key is made of the format {lower_user_id}_{higher_user_id}.
 
-** PeopleFragment.kt **
+
+**PeopleFragment.kt**
 
 ***
 
@@ -25,7 +26,8 @@ As of the current commit, under handleSwipe(), a line has been added to check if
 
 Work is currently underway for a card that will redirect users to their match if they so choose, and is nearly finished (subsequently this section will be changed to reflect that)
 
-** MatchListFragment.kt **
+
+**MatchListFragment.kt**
 
 ***
 
