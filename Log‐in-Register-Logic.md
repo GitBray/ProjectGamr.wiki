@@ -1,5 +1,5 @@
 Login old accounts and register new accounts into the Gamr database. 
-  Uses login.php and register.php, (See PHP files), to accept a username and password.
+  Uses login.php and register.php, (See PHP Documentation), to accept a username and password.
 
 Login logic
 
