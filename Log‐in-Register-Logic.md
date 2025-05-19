@@ -2,6 +2,7 @@ Login old accounts and register new accounts into the Gamr database.
   Uses login.php and register.php, (See PHP files), to accept a username and password.
 
 Login logic
+
 RetrofitClient.apiService.loginUser(username, password)
     .enqueue(object : Callback<GenericResponse> {
         override fun onResponse(call: Call<GenericResponse>, response: Response<GenericResponse>) {
@@ -17,6 +18,7 @@ RetrofitClient.apiService.loginUser(username, password)
 
 
 Register logic
+
 $username = $_POST['username'] ?? '';
 $password = $_POST['password'] ?? '';
 
