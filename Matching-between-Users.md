@@ -22,10 +22,11 @@ The logic for determining and storing matches is handled almost entirely in the 
 
 The logic for displaying the match, is handled in PeopleFragment
 
-As of the current commit, under handleSwipe(), a line has been added to check if the output was "Match created". If the output is correct, a "Toast" icon will inform the user that they have matched with another. 
+Two instance variables have been added to determine whether a 'match popup' should appear.
 
-Work is currently underway for a card that will redirect users to their match if they so choose, and is nearly finished (subsequently this section will be changed to reflect that)
-
+under handleSwipe(), a line has been added to check if the output was "Match created". 
+When this happens, a Box containing the matched user's name, and 2 buttons will popup.
+"Keep Swiping" closes the box, "Chat Now" option will bring you to the ChatWindowFragment, with the matched user passed as the argument.
 
 **MatchListFragment.kt**
 
