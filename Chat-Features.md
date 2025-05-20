@@ -1,9 +1,12 @@
-**Futureproofing**
+**Database Logic**
 
-As of the end of Sprint 2, Chat has not been fully integrated with the database.
-For now, dummy instances of the user class have been hardcoded as matches for testing and demo purposes. 
+As of Sprint 3, chat is fully implemented into the database. The send_message and get_messages php files handle the logic of communication.
 
-The state of the code is built with the addition of database communication in mind, with functionality to pull chat history and a user's matches from the User and Message data classes.
+For the small scale of our app, it is sufficient that we have a single table holding all messages.
+In the message window, a user will pull all messages from this table that involve both their userID and the userId of the clicked user (communicated using Bundle)
+
+A timestamp is grabbed each time a message is sent, and displayed with the message as well as communicated with the database.
+The output of get_messages.php is sorted by timestamp, displaying the messages in the proper chronological order.
 
 ***
 
@@ -25,14 +28,14 @@ ChatWindowFragment.kt uses 'Bundle' to create a new instance of itself when give
 
 Formatting is handled in fragment_chat_window.xml, which is inflated on creation of the fragment view.
 
-Currently, a dummy chat history is used to test the display of stored messages.
 
-On a click of the send button, three parameters are sent to addMessage():
+On a click of the send button, three parameters are sent to the database.
 1. The message contents
-2. A boolean isUserMessage (currently checks if sender is userID 1)
+2. The sender and user id
 3. A timestamp of when the button was pressed
 
-addMessage() serves the purpose of displaying messages pulled from the database or actively being sent.
+addMessage() serves the purpose of displaying messages pulled from the database.
+addMessage() is called when a message is sent, to display the newest message
 
 ***
 
