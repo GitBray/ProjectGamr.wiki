@@ -2,7 +2,7 @@
 
 ***
 
-For the 5/15/25 Commits, be sure to download the updated submit_swipe.php and the new get_matches.php
+For match logic, be sure to download the updated submit_swipe.php and the new get_matches.php
 
 get_matches.php does as you may expect, grabs matches from the 'match' table that are associated with the requested userid. 
 
