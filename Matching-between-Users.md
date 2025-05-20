@@ -35,8 +35,10 @@ When this happens, a Box containing the matched user's name, and 2 buttons will 
 Access of the backend is handled in the loadMatches() function within MatchListFragment.kt
 
 It first begins with some basic error detection, if an current userID can't be grabbed, it is set to -1, and the call will not be made.
-
-A single dummy match is included for visual and testing purposes, it is entitled "GamrDev" and should show up at the bottom of a user's list. 
-
+ 
 In loadMatches() the call is made to retrofit to the get_matches.php file, 
 the userid's are pulled and communicated with MatchAdapter() to insert their actual data into cards.  
+
+An instance variable detects whether matches exist, and if they do, they will be shown.
+If no matches exist, text stating 'You have not matched with anyone.' will be set to 'visible'. 
+ 
