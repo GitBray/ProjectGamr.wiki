@@ -24,9 +24,13 @@ the MatchAdapter class within handles the binding of this information
 
 **Chat Window Fragment**
 
+
 ChatWindowFragment.kt uses 'Bundle' to create a new instance of itself when given a new userID as a key. 
 
 Formatting is handled in fragment_chat_window.xml, which is inflated on creation of the fragment view.
+Before the chats, a Toolbar displays the current user that is being chatted with. 
+Chat messages are made up of a ScrollView, with each instance of a message being displayed in bubble items.
+
 
 
 On a click of the send button, three parameters are sent to the database.
