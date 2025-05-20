@@ -1,3 +1,8 @@
+**Disclaimer**
+***
+As we continue to learn kotlin and android studio, ChatGPT has proved useful.
+It assisted considerably in creation of phps, composable formats, and matchAdapter()
+
 **PHP and Logic**
 
 ***
