@@ -13,7 +13,12 @@ Users can upload or update their profile image through the Profile tab. The chan
 ## How It Works
 - Backend 
 
-The uploaded profile image is stored in the server and its URL is saved in the image_url column of the users table.
+Uploaded profile images are stored in the backend server.
+
+The image_url column in the users table stores the full URL to the uploaded image.
+
 - Frontend
 
-PeopleFragment.kt checks for the presence of a URL. If absent, it shows default_profile.png. If present, it uses Coil to fetch and display the image.
+If image_url is empty or null: shows default_profile.png.
+
+If image_url exists: uses Coil to load and display the image in the swipe card.
