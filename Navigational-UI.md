@@ -75,6 +75,6 @@
 
 **fragment_profile.xml**
 
-    This fragment contains two editable text boxes that will be displayed on the
-    current user's profile, as well as a save button and a discard button. This
-    page does not currently communicate with the database.
+    This fragment displays some of the user's profile information and allows the information to be edited.
+    Information is loaded and saved from the database.
+    The add media feature is not complete and is not visible in the live version of the app.
